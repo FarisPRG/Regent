@@ -13,7 +13,7 @@ export function WhyUs() {
 
       <div className="mt-16 grid gap-px bg-border md:grid-cols-2">
         {t.why.items.map((item, i) => {
-          const Icon = icons[i % icons.length];
+          const Icon = icons[i % icons.length]!;
           return (
             <div
               key={item.name}
