@@ -26,7 +26,7 @@ export function Services() {
 
       <div className="mt-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
         {t.services.items.map((s, i) => {
-          const Icon = icons[i % icons.length];
+          const Icon = icons[i % icons.length]!;
           return (
             <div key={s.name} className="group border-t border-border pt-8 transition-colors hover:border-gold/50">
               <Icon className="size-6 text-gold" strokeWidth={1.25} />

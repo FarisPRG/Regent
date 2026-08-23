@@ -14,8 +14,8 @@ export function Hero() {
         height={1088}
         className="absolute inset-0 h-full w-full object-cover"
       />
-      <div className="absolute inset-0 bg-navy-deep/80" />
-      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-background/70" />
+      <div className="absolute inset-0 bg-navy-deep/55" />
+      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/25 to-background/60" />
 
       <div className="relative mx-auto w-full max-w-6xl px-6 pt-28 pb-20 md:px-10">
         <p className="reveal text-xs uppercase tracking-[0.3em] text-gold">{t.hero.eyebrow}</p>
