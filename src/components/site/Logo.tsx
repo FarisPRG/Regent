@@ -1,4 +1,4 @@
-import logoAsset from "@/assets/regent-logo.png.asset.json";
+import logoAsset from "@/assets/Regent Logo.jpg";
 import { useLanguage } from "@/lib/i18n";
 
 export function Logo({ compact = false }: { compact?: boolean }) {
@@ -11,7 +11,7 @@ export function Logo({ compact = false }: { compact?: boolean }) {
         }`}
       >
         <img
-          src={logoAsset.url}
+          src={logoAsset}
           alt="Regent Sama Al-Najah"
           width={44}
           height={44}
